@@ -1,0 +1,7 @@
+{
+  "name": "Anime Plot Dating",
+  "description": "A personality-first anonymous dating app for anime fans featuring two distinct themes, archetype avatars, and otaku-centric bonding mechanics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
